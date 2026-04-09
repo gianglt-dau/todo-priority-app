@@ -28,8 +28,7 @@ export default function App() {
   function handleToggle(id) {
     setTodos((prev) => toggleTodoStatus(prev, id));
   }
-  \
-  
+
   const displayedTodos = useMemo(() => {
     return sortTodosByPriority(filterTodos(todos, filter));
   }, [todos, filter]);
